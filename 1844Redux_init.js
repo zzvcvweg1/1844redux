@@ -477,13 +477,13 @@ campaignTrail_temp.opponents_weighted_json = [
 ];
 
 campaignTrail_temp.modBoxTheme = {
-    "header_color": "#293E4B",
-    "header_text_color": "#FAF2DF",
-    "description_text_color": "#292820",
-    "description_background_color": "#F8F2E5",
-    "main_color": "#E6DCC7",
-    "secondary_color": "#293E4B",
-    "ui_text_color": "#FAF2DF"
+    "header_color": "#75393D",
+    "header_text_color": "#FFFFFF",
+    "description_text_color": "#000000",
+    "description_background_color": "#F4F2E8",
+    "main_color": "#E3DCCA",
+    "secondary_color": "#75393D",
+    "ui_text_color": "#FFFFFF"
 };
 
 campaignTrail_temp.candidate_dropout_json = [];
@@ -492,29 +492,29 @@ campaignTrail_temp.base_year = 1844;
 campaignTrail_temp.code2_id = "1844Redux";
 
 jet_data = {
-    "headerColor": "#293E4B",
-    "headerTextColor": "#FAF2DF",
-    "windowColor": "#E6DCC7",
-    "containerColor": "#F3EBDD",
-    "innerWindowColor": "#F8F2E5",
-    "innerWindowTextColor": "#292820",
-    "descriptionWindowColor": "#F8F2E5",
-    "descriptionWindowTextColor": "#292820",
-    "startButtonColor": "#E9DEC7",
+    "headerColor": "#75393D",
+    "headerTextColor": "#FFFFFF",
+    "windowColor": "#E3DCCA",
+    "containerColor": "#FAF9F5",
+    "innerWindowColor": "#F4F2E8",
+    "innerWindowTextColor": "#000000",
+    "descriptionWindowColor": "#F4F2E8",
+    "descriptionWindowTextColor": "#000000",
+    "startButtonColor": "#e8e8e8",
     "bannerImageUrl": "https://campaigntrailshowcase.com/static/images/banners/banner_classic.png",
     "backgroundImageUrl": "",
     "gameTitle": "THE CAMPAIGN TRAIL",
     "customQuote": "“Who is James K. Polk?” — Whig Campaign Slogan, 1844",
-    "quoteTextColor": "#293E4B",
-    "endingTextColor": "#292820",
+    "quoteTextColor": "#FFFFFF",
+    "endingTextColor": "#000000",
     "modBoxTheme": {
-        "header_color": "#293E4B",
-        "header_text_color": "#FAF2DF",
-        "description_text_color": "#292820",
-        "description_background_color": "#F8F2E5",
-        "main_color": "#E6DCC7",
-        "secondary_color": "#293E4B",
-        "ui_text_color": "#FAF2DF"
+        "header_color": "#75393D",
+        "header_text_color": "#FFFFFF",
+        "description_text_color": "#000000",
+        "description_background_color": "#F4F2E8",
+        "main_color": "#E3DCCA",
+        "secondary_color": "#75393D",
+        "ui_text_color": "#FFFFFF"
     }
 };
 
@@ -523,55 +523,34 @@ campaignTrail_temp.musicOn = false;
 
 if (typeof nct_stuff !== "undefined" && nct_stuff.themes && nct_stuff.themes[nct_stuff.selectedTheme]) {
     const theme = nct_stuff.themes[nct_stuff.selectedTheme];
-    theme.coloring_title = "#293E4B";
-    theme.coloring_window = "#E6DCC7";
-    theme.coloring_container = "#F3EBDD";
-    theme.text_col = "#292820";
+    theme.coloring_title = "#75393D";
+    theme.coloring_window = "#E3DCCA";
+    theme.coloring_container = "#FAF9F5";
     theme.header_image = "https://campaigntrailshowcase.com/static/images/banners/banner_classic.png";
-    theme.background = "";
     theme.body_background = "";
+    theme.background = "";
     theme.window_url = "";
+    theme.text_col = "#000000";
 }
 
 if (typeof document !== "undefined") {
-    document.body.style.background = "#B9B9AA";
+    document.body.style.backgroundColor = "#C5CDD1";
+    document.body.style.backgroundImage = "none";
     const header = document.getElementById("header");
     if (header) header.src = "https://campaigntrailshowcase.com/static/images/banners/banner_classic.png";
     const container = document.querySelector(".container");
-    if (container) container.style.backgroundColor = "#F3EBDD";
+    if (container) container.style.backgroundColor = "#FAF9F5";
+    if (document.getElementById("wittyquote")) document.getElementById("wittyquote").textContent = "“Who is James K. Polk?” — Whig Campaign Slogan, 1844";
 
     if (document.getElementById("redux_style")) document.getElementById("redux_style").remove();
     const style = document.createElement("style");
     style.id = "redux_style";
     style.textContent = `
-        .container {
-            background-color: #F3EBDD !important;
-            border-color: #A99B80;
-            color: #292820;
-        }
-        #game_window {
-            background: #E6DCC7 !important;
-            border-color: #A99B80;
-            color: #292820;
-        }
-        .game_header {
-            background: linear-gradient(#304653, #293E4B) !important;
-            border-color: #A28A5E;
-            color: #FAF2DF;
-        }
-        .game_header h2 {
-            color: #FAF2DF;
-            font-family: Georgia, "Times New Roman", serif;
-            font-style: normal;
-            letter-spacing: .045em;
-        }
-        #wittyquote {
-            background-color: #E6DCC7;
-            color: #293E4B !important;
-            font-family: Georgia, "Times New Roman", serif;
-            font-style: italic;
-            border-bottom: 1px solid #B8AA8D;
-        }
+        .container { background-color: #FAF9F5 !important; border-color: #C9C9C9; color: #000000; }
+        #game_window { background-color: #E3DCCA !important; border-color: #BEB9AC; color: #000000; }
+        .game_header { background-color: #75393D !important; border-color: #C9C9C9; }
+        .game_header h2 { color: #FFFFFF; }
+        #wittyquote { background-color: #3A4B70; color: #FFFFFF; }
         #game_window .inner_window_w_desc,
         #game_window .inner_window_front,
         #game_window .inner_window_question,
@@ -584,91 +563,27 @@ if (typeof document !== "undefined") {
         #game_window #overall_result,
         #game_window #state_result,
         #game_window #state_info {
-            background-color: #F8F2E5 !important;
-            border-color: #B8AA8D;
-            color: #292820;
+            background-color: #F4F2E8 !important;
+            border-color: #C9C9C9;
+            color: #000000;
         }
         #game_window #state_info h3,
         #game_window #state_result h3,
         #game_window #overall_result h3,
         #game_window .overlay_window h3,
         #game_window .inner_window_question h3 {
-            background-color: #E7DCC5;
-            border-color: #B8AA8D;
-            color: #293E4B;
+            background-color: #DFE5E3;
+            color: #000000;
         }
-        #game_window #campaign_sign {
-            background-color: #293E4B;
-            border-color: #A28A5E;
-        }
-        #game_window #campaign_sign p,
-        #game_window #campaign_sign h3 {
-            color: #FAF2DF;
-        }
-        #game_window #map_container,
-        #game_window #map_container_poll {
-            background-color: #F8F2E5;
-            border-color: #B8AA8D;
-        }
-        #game_window #menu_container,
-        #game_window #menu_container_poll,
-        #game_window #overall_result_container,
-        #game_window #state_result_container {
-            background-color: #E6DCC7;
-        }
-        #game_window #results_container,
-        #game_window #final_results_description,
-        #game_window #state_result_data_summary,
-        #game_window #state_result_data_details {
-            color: #292820;
-        }
-        #game_window #final_results_description h3,
-        #game_window #results_container h3 {
-            font-family: Georgia, "Times New Roman", serif;
-            color: #293E4B;
-        }
-        .campaign_trail_start_emphasis {
-            background-color: #E9DEC7;
-            border-color: #A99B80;
-        }
-        #game_window button,
-        #game_window input[type="button"],
-        #game_window input[type="submit"],
-        #game_window select {
-            background-color: #F2E8D4;
-            color: #292820;
-            border: 1px solid #A99B80;
-            border-radius: 2px;
-        }
-        #game_window button:not(:disabled):hover,
-        #game_window input[type="button"]:not(:disabled):hover,
-        #game_window input[type="submit"]:not(:disabled):hover {
-            background-color: #E6D7B8;
-        }
-        #game_window button:disabled,
-        #game_window input:disabled,
-        #game_window select:disabled {
-            opacity: .6;
-        }
-        #game_window button:focus-visible,
-        #game_window input:focus-visible,
-        #game_window select:focus-visible {
-            outline: 2px solid #526A75;
-            outline-offset: 2px;
-        }
-        #game_window input[type="radio"],
-        #game_window input[type="checkbox"] {
-            accent-color: #293E4B;
-        }
-        #game_window a,
-        .footer a,
-        #site_credits a {
-            color: #345C72;
-        }
-        .footer {
-            color: #292820;
-            border-color: #B8AA8D;
-        }
+        #game_window #campaign_sign { background-color: #3A4B70; border-color: #75393D; }
+        #game_window #campaign_sign p, #game_window #campaign_sign h3 { color: #FFFFFF; }
+        #game_window #map_container, #game_window #map_container_poll { background-color: #F2F1EA; }
+        #game_window #menu_container, #game_window #menu_container_poll,
+        #game_window #overall_result_container, #game_window #state_result_container { background-color: #E3DCCA; }
+        #game_window #results_container, #game_window #final_results_description,
+        #game_window #state_result_data_summary, #game_window #state_result_data_details { color: #000000; }
+        .campaign_trail_start_emphasis { background-color: #E8E8E8; }
+        .footer { color: #000000; }
     `;
     document.head.appendChild(style);
 
@@ -1070,30 +985,29 @@ if (typeof document !== "undefined" && document.getElementById("music_player") &
         #music_player.custom-player-box {
           display: flex !important;
           align-items: center;
-          gap: 12px;
-          padding: 12px;
-          background: #293E4B;
-          border: 3px double #BCA77B;
-          border-radius: 2px;
-          max-width: 640px;
-          margin: 10px auto;
-          font-family: Georgia, "Times New Roman", serif;
-          color: #FAF2DF;
+          gap: 20px;
+          padding: 20px;
+          background: #1A1918;
+          border: 5px solid #FFFFFF;
+          border-radius: 10px;
+          max-width: 900px;
+          margin: auto;
+          font-family: Arial, sans-serif;
           box-sizing: border-box;
         }
 
         #custom_player_wrapper {
           display: flex;
           align-items: center;
-          gap: 14px;
+          gap: 8px;
           width: 100%;
         }
 
         #album_cover {
-          width: 100px;
-          height: 100px;
-          background: #E6DCC7 center / contain no-repeat;
-          border: 2px solid #BCA77B;
+          width: 150px;
+          height: 150px;
+          background: #ddd center / cover no-repeat;
+          border: 3px solid #FFFFFF;
           flex-shrink: 0;
           box-sizing: border-box;
         }
@@ -1114,26 +1028,25 @@ if (typeof document !== "undefined" && document.getElementById("music_player") &
         }
 
         #track_name {
-          font-size: 19px !important;
+          font-size: 28px !important;
           line-height: 1.2 !important;
           font-weight: bold;
-          color: #FAF2DF;
+          color: #fff;
           word-break: break-word;
         }
 
         #artist_name {
-          font-size: 13px !important;
+          font-size: 20px !important;
           line-height: 1.2 !important;
-          color: #FAF2DF;
+          color: #fff;
           word-break: break-word;
         }
 
         #custom_player_sliders {
           display: flex;
           flex-direction: column;
-          gap: 5px;
-          margin-bottom: 8px;
-          width: 100%;
+          gap: 8px;
+          margin-bottom: 10px;
         }
 
         .custom-player-row {
@@ -1143,16 +1056,14 @@ if (typeof document !== "undefined" && document.getElementById("music_player") &
         }
 
         .custom-player-row label {
-          width: 69px;
-          color: #FAF2DF !important;
+          width: 70px;
+          color: #fff !important;
           flex-shrink: 0;
         }
 
         #volume_slider,
         #progress_slider {
-          width: 100% !important;
-          min-width: 0;
-          accent-color: #D5B980;
+          width: 400px !important;
           max-width: 100%;
           flex: 1;
         }
@@ -1166,47 +1077,16 @@ if (typeof document !== "undefined" && document.getElementById("music_player") &
 
         #custom_player_controls button {
           padding: 5px 10px;
-          font-size: 13px;
-          background: #F2E8D4;
-          color: #292820;
-          border: 1px solid #A28A5E;
-          border-radius: 2px;
+          font-size: 16px;
           cursor: pointer;
         }
 
         #track_dropdown {
           padding: 5px;
-          font-size: 13px;
-          margin-left: 4px;
-          background: #F2E8D4;
-          color: #292820;
-          border: 1px solid #A28A5E;
-          border-radius: 2px;
+          font-size: 14px;
+          margin-left: 10px;
           cursor: pointer;
           max-width: 100%;
-        }
-        #artist_name:empty {
-          display: none;
-        }
-
-        #custom_player_controls button:hover {
-          background-color: #E6D7B8;
-        }
-
-        #custom_player_controls button:focus-visible,
-        #track_dropdown:focus-visible,
-        #volume_slider:focus-visible,
-        #progress_slider:focus-visible {
-          outline: 2px solid #D5B980;
-          outline-offset: 2px;
-        }
-
-        @media (max-width: 500px) {
-          #music_player.custom-player-box { padding: 8px; }
-          #custom_player_wrapper { gap: 8px; }
-          #album_cover { width: 72px; height: 72px; }
-          #track_name { font-size: 16px !important; }
-          #track_dropdown { margin-left: 0; }
         }
       `;
       document.head.appendChild(style);
