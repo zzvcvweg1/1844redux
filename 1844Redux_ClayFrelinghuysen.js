@@ -7065,7 +7065,18 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 399,
             "candidate": 132,
             "affected_candidate": 132,
-            "state_multiplier": 0
+            "state_multiplier": 0.0025
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14552,
+        "fields": {
+            "answer": 4233,
+            "state": 399,
+            "candidate": 132,
+            "affected_candidate": 131,
+            "state_multiplier": -0.001
         }
     },
     {
@@ -7076,7 +7087,18 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 402,
             "candidate": 132,
             "affected_candidate": 132,
-            "state_multiplier": 0
+            "state_multiplier": 0.0025
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14553,
+        "fields": {
+            "answer": 4234,
+            "state": 402,
+            "candidate": 132,
+            "affected_candidate": 131,
+            "state_multiplier": -0.001
         }
     },
     {
@@ -7087,7 +7109,18 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 401,
             "candidate": 132,
             "affected_candidate": 132,
-            "state_multiplier": 0
+            "state_multiplier": 0.0025
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14554,
+        "fields": {
+            "answer": 4235,
+            "state": 401,
+            "candidate": 132,
+            "affected_candidate": 131,
+            "state_multiplier": -0.001
         }
     },
     {
@@ -7098,7 +7131,18 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 407,
             "candidate": 132,
             "affected_candidate": 132,
-            "state_multiplier": 0
+            "state_multiplier": 0.0025
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14555,
+        "fields": {
+            "answer": 4236,
+            "state": 407,
+            "candidate": 132,
+            "affected_candidate": 131,
+            "state_multiplier": -0.001
         }
     }
 ];
