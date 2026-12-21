@@ -585,13 +585,14 @@ if (typeof document !== "undefined") {
         #game_window #running_mate_pic {
             height: 32%;
             width: auto;
-            aspect-ratio: 3 / 4;
+            aspect-ratio: 360 / 429;
             object-fit: contain;
         }
         #game_window #candidate_image img,
         #game_window #running_mate_image img {
-            width: 187.5px;
+            width: auto;
             height: 250px;
+            aspect-ratio: 360 / 429;
             object-fit: contain;
             display: block;
         }
