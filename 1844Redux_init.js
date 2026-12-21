@@ -11,7 +11,7 @@ campaignTrail_temp.election_json = [
             "recommended_reading": "<h4 style=\"margin-top: 0.5em;\">General Resources</h4>Walter Borneman - <a href=\"http://www.amazon.com/exec/obidos/ASIN/0812976746/amhius20-20\">Polk: The Man Who Transformed the Presidency and America</a> <br/> Robert Merry - <a href=\"http://www.amazon.com/exec/obidos/ASIN/074329744X/amhius20-20\">A Country of Vast Designs: James K. Polk, the Mexican War and the Conquest of the American Continent</a> <br/> David Heidler and Joanne Heidler - <a href=\"http://www.amazon.com/exec/obidos/ASIN/0812978951/amhius20-20\">Henry Clay: The Essential American</a>",
             "has_visits": 0,
             "no_electoral_majority_image": "https://file.garden/aNtjn2887DiA_8HP/1844.jpg",
-            "creator": "Samthaman, and Bigglesuede",
+            "creator": "Samthaman (ported by bigglesuede)",
             "is_historical": 1,
             "display_year": "1844 Redux",
             "recommended_reading_enabled": true,
@@ -31,7 +31,7 @@ campaignTrail_temp.temp_election_list = [
 
 RecReading = true;
 
-campaignTrail_temp.credits = "by Samthaman<br><br><b><small>🐰 <a href='https://hunchonautilus.github.io/nct-mod-code-retrieval/bunnyhop/index.html' target='_BLANK' style='color:#0066cc;'>QUESTIONS RANDOMIZED WITH BUNNYHOP.</a></small></b><br><small>Music player: <a href='https://strawberrymaster.github.io/womble/' target='_BLANK'>Womble</a> / No More MAGA.</small>";
+campaignTrail_temp.credits = "by Samthaman (ported by bigglesuede) <br><br><b><small>🐰 <a href='https://hunchonautilus.github.io/nct-mod-code-retrieval/bunnyhop/index.html' target='_BLANK' style='color:#0066cc;'>QUESTIONS RANDOMIZED WITH BUNNYHOP.</a></small></b><br><small>Music player: <a href='https://strawberrymaster.github.io/womble/' target='_BLANK'>Womble</a> / No More MAGA.</small>";
 
 campaignTrail_temp.global_parameter_json = [
     {
