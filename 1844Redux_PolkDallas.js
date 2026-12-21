@@ -6910,12 +6910,12 @@ campaignTrail_temp.answer_feedback_json = [
 ];
 
 //#startcode
-campaignTrail_temp.candidate_image_url = "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/James_Polk_%283x4_cropped%29.jpg/960px-James_Polk_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail";
-campaignTrail_temp.running_mate_image_url = "https://upload.wikimedia.org/wikipedia/commons/f/f8/George_Mifflin_Dallas_1848_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled";
+campaignTrail_temp.candidate_image_url = "https://file.garden/aNtjn2887DiA_8HP/polk.jpg";
+campaignTrail_temp.running_mate_image_url = "https://file.garden/aNtjn2887DiA_8HP/dallas.jpg";
 campaignTrail_temp.candidate_last_name = "Polk";
 campaignTrail_temp.running_mate_last_name = "Dallas";
 campaignTrail_temp.running_mate_state_id = 402;
-campaignTrail_temp.election_json[0].fields.no_electoral_majority_image = "https://upload.wikimedia.org/wikipedia/commons/7/7c/Clay_1848_%283x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled";
+campaignTrail_temp.election_json[0].fields.no_electoral_majority_image = "https://file.garden/aNtjn2887DiA_8HP/clay.jpg";
 campaignTrail_temp.election_json[0].fields.no_electoral_majority_message = campaignTrail_temp.election_json[0].fields.no_electoral_majority_image;
 //#endcode
 
