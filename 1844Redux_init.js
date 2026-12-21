@@ -70,7 +70,7 @@ campaignTrail_temp.candidate_json = [
             "state": "Tennessee",
             "priority": 1,
             "description": "James K. Polk emerged as the Democratic dark horse after Martin Van Buren's reluctance to annex Texas cost him the nomination. A former Speaker of the House and Governor of Tennessee, Polk enjoys considerable support throughout the South. However, victory will require him to carry several Northern states. Territorial ambitions in Oregon, lingering affection for Andrew Jackson, and the growing Catholic electorate may prove instrumental in this endeavor. Meanwhile, President John Tyler has yet to formally withdraw his independent candidacy.",
-            "color_hex": "#2156CA",
+            "color_hex": "#1A32C9",
             "secondary_color_hex": "#e8eef9",
             "is_active": 1,
             "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/James_Polk_%283x4_cropped%29.jpg/960px-James_Polk_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -92,7 +92,7 @@ campaignTrail_temp.candidate_json = [
             "state": "Kentucky",
             "priority": 2,
             "description": "Henry Clay enters his third presidential contest as the favorite against Polk. His immediate challenge is to establish a position on Texas without alienating one faction or another of the Whig Party.\n\nClay would much prefer to sidestep the contentious questions of slavery and territorial expansion, instead championing protective tariffs, internal improvements, and a national currency. Can the Great Compromiser overcome the legacy of his bitter defeats at the hands of Andrew Jackson and finally claim the White House?",
-            "color_hex": "#D89D37",
+            "color_hex": "#D39E44",
             "secondary_color_hex": "#fbf5eb",
             "is_active": 1,
             "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Clay_1848_%283x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -114,7 +114,7 @@ campaignTrail_temp.candidate_json = [
             "state": "Kentucky",
             "priority": 3,
             "description": "\n NOTE: NOT PLAYABLE ON FIRST RELEASE<p>James G. Birney, a former Kentucky slaveholder turned abolitionist, makes his second bid for the Presidency under the banner of the Liberty Party. Having received little more than 7,000 votes in 1840, Birney hopes that the controversy surrounding the annexation of Texas will bring new converts to his cause.</p><p>While victory is all but impossible, Birney could determine the outcome of this election. Can he establish abolitionism as a permanent force in American politics, even at the risk of handing Polk the Presidency?</p>",
-            "color_hex": "#E7DC25",
+            "color_hex": "#F6EB16",
             "secondary_color_hex": "#fcfbe9",
             "is_active": 1,
             "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/James._G_Birney.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
@@ -136,7 +136,7 @@ campaignTrail_temp.candidate_json = [
             "state": "Virginia",
             "priority": 4,
             "description": "NOTE: NOT PLAYABLE ON FIRST RELEASE <p>John Tyler assumed the Presidency upon the untimely death of William Henry Harrison, only to find himself expelled from the very party that elected him. Now politically homeless, Tyler hopes to secure a second term by championing the annexation of Texas.</p><p>Unfortunately for Tyler, the Democrats have nominated an expansionist of their own in James K. Polk. Can Tyler rally enough disaffected Democrats and Southern Whigs to mount a credible independent campaign, or will he be forced to withdraw in Polk's favor?</p>",
-            "color_hex": "#259C4A",
+            "color_hex": "#19873A",
             "secondary_color_hex": "#e9f5ec",
             "is_active": 1,
             "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/John_Tyler.png/960px-John_Tyler.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -158,7 +158,7 @@ campaignTrail_temp.candidate_json = [
             "state": "Pennsylvania",
             "priority": 5,
             "description": "''",
-            "color_hex": "#2156CA",
+            "color_hex": "#1A32C9",
             "secondary_color_hex": "#e8eef9",
             "is_active": 0,
             "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/George_Mifflin_Dallas_1848_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -180,7 +180,7 @@ campaignTrail_temp.candidate_json = [
             "state": "New Hampshire",
             "priority": 6,
             "description": "''",
-            "color_hex": "#2156CA",
+            "color_hex": "#1A32C9",
             "secondary_color_hex": "#e8eef9",
             "is_active": 0,
             "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Levi_Woodbury.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -202,7 +202,7 @@ campaignTrail_temp.candidate_json = [
             "state": "New Jersey",
             "priority": 7,
             "description": "''",
-            "color_hex": "#D89D37",
+            "color_hex": "#D39E44",
             "secondary_color_hex": "#fbf5eb",
             "is_active": 0,
             "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Theodore_Frelinghuysen.jpg/960px-Theodore_Frelinghuysen.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -224,7 +224,7 @@ campaignTrail_temp.candidate_json = [
             "state": "Massachusetts",
             "priority": 8,
             "description": "''",
-            "color_hex": "#D89D37",
+            "color_hex": "#D39E44",
             "secondary_color_hex": "#fbf5eb",
             "is_active": 0,
             "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Daniel_Webster_Photograph_edited.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -246,7 +246,7 @@ campaignTrail_temp.candidate_json = [
             "state": "Ohio",
             "priority": 9,
             "description": "''",
-            "color_hex": "#D89D37",
+            "color_hex": "#D39E44",
             "secondary_color_hex": "#fbf5eb",
             "is_active": 0,
             "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Justice_John_McLean_daguerreotype_by_Mathew_Brady_1849.jpg/960px-Justice_John_McLean_daguerreotype_by_Mathew_Brady_1849.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -268,7 +268,7 @@ campaignTrail_temp.candidate_json = [
             "state": "Ohio",
             "priority": 10,
             "description": "''",
-            "color_hex": "#E7DC25",
+            "color_hex": "#F6EB16",
             "secondary_color_hex": "#fcfbe9",
             "is_active": 0,
             "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/TMorris.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
@@ -290,7 +290,7 @@ campaignTrail_temp.candidate_json = [
             "state": "South Carolina",
             "priority": 11,
             "description": "''",
-            "color_hex": "#259C4A",
+            "color_hex": "#19873A",
             "secondary_color_hex": "#e9f5ec",
             "is_active": 0,
             "image_url": "'",
@@ -312,7 +312,7 @@ campaignTrail_temp.candidate_json = [
             "state": "New York",
             "priority": 12,
             "description": "''",
-            "color_hex": "#2156CA",
+            "color_hex": "#1A32C9",
             "secondary_color_hex": "#e8eef9",
             "is_active": 0,
             "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/GovSilasWrightNY.png/960px-GovSilasWrightNY.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -334,7 +334,7 @@ campaignTrail_temp.candidate_json = [
             "state": "New York",
             "priority": 13,
             "description": "''",
-            "color_hex": "#E7DC25",
+            "color_hex": "#F6EB16",
             "secondary_color_hex": "#fcfbe9",
             "is_active": 0,
             "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Gerrit_Smith_-_Brady-Handy.jpg/960px-Gerrit_Smith_-_Brady-Handy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -356,7 +356,7 @@ campaignTrail_temp.candidate_json = [
             "state": "Ohio",
             "priority": 14,
             "description": "''",
-            "color_hex": "#D89D37",
+            "color_hex": "#D39E44",
             "secondary_color_hex": "#fbf5eb",
             "is_active": 0,
             "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Joshua_Reed_Giddings_-_Brady-Handy.jpg/960px-Joshua_Reed_Giddings_-_Brady-Handy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -368,6 +368,12 @@ campaignTrail_temp.candidate_json = [
         }
     }
 ];
+
+HistHexcolour = [campaignTrail_temp.candidate_json[0].fields.color_hex, campaignTrail_temp.candidate_json[1].fields.color_hex, campaignTrail_temp.candidate_json[2].fields.color_hex, "#999999"];
+HistName = [" James K. Polk", " Henry Clay", " James G. Birney", " Other"];
+HistEV = [170, 105, 0, 0];
+HistPV = ["1,339,494", "1,300,004", "62,103", "2,058"];
+HistPVP = ["49.5%", "48.1%", "2.3%", "0.1%"];
 
 campaignTrail_temp.running_mate_json = [
     {
