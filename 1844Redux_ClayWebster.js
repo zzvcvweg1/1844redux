@@ -4747,6 +4747,266 @@ campaignTrail_temp.answer_score_issue_json = [
             "issue_score": 0.5,
             "issue_importance": 1
         }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 1709,
+        "fields": {
+            "answer": 4156,
+            "issue": 47,
+            "issue_score": 0.65,
+            "issue_importance": 1
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 1710,
+        "fields": {
+            "answer": 4157,
+            "issue": 47,
+            "issue_score": -0.2,
+            "issue_importance": 1
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 1711,
+        "fields": {
+            "answer": 4157,
+            "issue": 51,
+            "issue_score": 0.2,
+            "issue_importance": 0.5
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 1712,
+        "fields": {
+            "answer": 4158,
+            "issue": 48,
+            "issue_score": 0.55,
+            "issue_importance": 0.5
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 1713,
+        "fields": {
+            "answer": 4158,
+            "issue": 50,
+            "issue_score": 0.6,
+            "issue_importance": 0.5
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 1714,
+        "fields": {
+            "answer": 4159,
+            "issue": 47,
+            "issue_score": -0.05,
+            "issue_importance": 1
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 1715,
+        "fields": {
+            "answer": 4160,
+            "issue": 47,
+            "issue_score": -0.5,
+            "issue_importance": 1
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 1716,
+        "fields": {
+            "answer": 4161,
+            "issue": 47,
+            "issue_score": 0.1,
+            "issue_importance": 0.5
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 1717,
+        "fields": {
+            "answer": 4162,
+            "issue": 47,
+            "issue_score": 0.55,
+            "issue_importance": 1
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 1718,
+        "fields": {
+            "answer": 4170,
+            "issue": 49,
+            "issue_score": 0.55,
+            "issue_importance": 1
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 1719,
+        "fields": {
+            "answer": 4171,
+            "issue": 51,
+            "issue_score": 0.35,
+            "issue_importance": 1
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 1720,
+        "fields": {
+            "answer": 4187,
+            "issue": 51,
+            "issue_score": -0.25,
+            "issue_importance": 0.5
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 1721,
+        "fields": {
+            "answer": 4189,
+            "issue": 48,
+            "issue_score": 0.1,
+            "issue_importance": 1
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 1722,
+        "fields": {
+            "answer": 4193,
+            "issue": 50,
+            "issue_score": 0.15,
+            "issue_importance": 0.5
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 1723,
+        "fields": {
+            "answer": 4194,
+            "issue": 50,
+            "issue_score": -0.55,
+            "issue_importance": 1
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 1724,
+        "fields": {
+            "answer": 4197,
+            "issue": 50,
+            "issue_score": -0.35,
+            "issue_importance": 0.5
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 1725,
+        "fields": {
+            "answer": 4206,
+            "issue": 47,
+            "issue_score": -0.6,
+            "issue_importance": 1
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 1727,
+        "fields": {
+            "answer": 4212,
+            "issue": 51,
+            "issue_score": 0.45,
+            "issue_importance": 0.5
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 1728,
+        "fields": {
+            "answer": 4213,
+            "issue": 49,
+            "issue_score": 0.55,
+            "issue_importance": 1
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 1729,
+        "fields": {
+            "answer": 4218,
+            "issue": 50,
+            "issue_score": -0.25,
+            "issue_importance": 0.5
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 1730,
+        "fields": {
+            "answer": 4221,
+            "issue": 47,
+            "issue_score": -0.4,
+            "issue_importance": 0.5
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 1731,
+        "fields": {
+            "answer": 4226,
+            "issue": 50,
+            "issue_score": -0.35,
+            "issue_importance": 0.5
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 1732,
+        "fields": {
+            "answer": 4228,
+            "issue": 47,
+            "issue_score": -0.45,
+            "issue_importance": 0.5
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 1733,
+        "fields": {
+            "answer": 4229,
+            "issue": 47,
+            "issue_score": -0.2,
+            "issue_importance": 0.5
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 1734,
+        "fields": {
+            "answer": 4230,
+            "issue": 47,
+            "issue_score": 0.05,
+            "issue_importance": 0.5
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 1735,
+        "fields": {
+            "answer": 4237,
+            "issue": 47,
+            "issue_score": -0.3,
+            "issue_importance": 0.5
+        }
     }
 ];
 
