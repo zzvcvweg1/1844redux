@@ -5,17 +5,17 @@ campaignTrail_temp.election_json = [
         "fields": {
             "year": 1844,
             "summary": "<p>President Tyler has brought the annexation of Texas to the forefront of this election. James K. Polk, the Democratic nominee, owes his nomination to his support for annexation. Henry Clay, the Whig nominee, enjoys greater flexibility.</p><p>The abolitionist Liberty Party threatens to siphon votes from the Whigs. Meanwhile, John Tyler stands ready to mount an independent campaign should Polk falter on Texas. Tariffs, internal improvements, and the national banking system remain prominent issues.</p>",
-            "image_url": "https://www.jetsimon.com/public/static/images/1844-election-photo.jpg",
+            "image_url": "https://file.garden/aNtjn2887DiA_8HP/1844.jpg",
             "winning_electoral_vote_number": 138,
             "advisor_url": "https://www.jetsimon.com/public/static/images/kendall-weed-1844.jpg",
             "recommended_reading": "<h4 style=\"margin-top: 0.5em;\">General Resources</h4>Walter Borneman - <a href=\"http://www.amazon.com/exec/obidos/ASIN/0812976746/amhius20-20\">Polk: The Man Who Transformed the Presidency and America</a> <br/> Robert Merry - <a href=\"http://www.amazon.com/exec/obidos/ASIN/074329744X/amhius20-20\">A Country of Vast Designs: James K. Polk, the Mexican War and the Conquest of the American Continent</a> <br/> David Heidler and Joanne Heidler - <a href=\"http://www.amazon.com/exec/obidos/ASIN/0812978951/amhius20-20\">Henry Clay: The Essential American</a>",
             "has_visits": 0,
-            "no_electoral_majority_image": "https://www.jetsimon.com/public/static/images/1844-election-photo.jpg",
-            "creator": "Samthaman",
+            "no_electoral_majority_image": "https://file.garden/aNtjn2887DiA_8HP/1844.jpg",
+            "creator": "Samthaman, and Bigglesuede",
             "is_historical": 1,
             "display_year": "1844 Redux",
             "recommended_reading_enabled": true,
-            "no_electoral_majority_message": "https://www.jetsimon.com/public/static/images/1844-election-photo.jpg"
+            "no_electoral_majority_message": "https://file.garden/aNtjn2887DiA_8HP/1844.jpg"
         }
     }
 ];
@@ -95,7 +95,7 @@ campaignTrail_temp.candidate_json = [
             "color_hex": "#D39E44",
             "secondary_color_hex": "#fbf5eb",
             "is_active": 1,
-            "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Clay_1848_%283x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "image_url": "https://file.garden/aNtjn2887DiA_8HP/clay.jpg",
             "electoral_victory_message": "<h3>Congratulations! You have won the 1844 Election</h3><p>At long last, the White House belongs to Henry Clay! After two unsuccessful presidential campaigns and more than four decades of public service, the Great Compromiser has finally secured the highest office in the Republic.<p> <p> Your immediate concern will be to prevent the annexation of Texas and, with any luck, consign that troublesome question to history. You may then turn your attention towards restoring the American System to its former glory and repairing the considerable damage inflicted upon it by Old Hickory and his successors.<p> <p> Unfortunately, the American people have seen fit to furnish you with a Democratic Congress. It appears that your celebrated talents for compromise will be required once again. Good luck, Mr. President!</p>",
             "electoral_loss_message": "<h3>Sorry. You have lost the 1844 Election</h3><p>For the third time in your distinguished political career, the Presidency has slipped through your fingers. To suffer defeat at the hands of Andrew Jackson was one thing. To suffer it at the hands of his comparatively obscure protégé is quite another.</p> </p> Mr. Polk's victory all but assures the annexation of Texas. You can only hope that his enthusiasm for territorial expansion does not plunge the Republic into war with Mexico. Even a victorious campaign would threaten to reopen the slavery question and perhaps tear your beloved Whig Party asunder. </p> </p> At sixty-seven years of age, you have almost certainly exhausted your opportunities to occupy the White House. Will posterity remember you as the Great Compromiser, the architect of the American System, or simply the greatest President America never had?",
             "no_electoral_majority_message": "<h3>Sorry. You have lost the 1844 Election</h3><p>For the third time in your distinguished political career, the Presidency has slipped through your fingers. To suffer defeat at the hands of Andrew Jackson was one thing. To suffer it at the hands of his comparatively obscure protégé is quite another.</p> </p> Mr. Polk's victory all but assures the annexation of Texas. You can only hope that his enthusiasm for territorial expansion does not plunge the Republic into war with Mexico. Even a victorious campaign would threaten to reopen the slavery question and perhaps tear your beloved Whig Party asunder. </p> </p> At sixty-seven years of age, you have almost certainly exhausted your opportunities to occupy the White House. Will posterity remember you as the Great Compromiser, the architect of the American System, or simply the greatest President America never had?",
@@ -117,7 +117,7 @@ campaignTrail_temp.candidate_json = [
             "color_hex": "#F6EB16",
             "secondary_color_hex": "#fcfbe9",
             "is_active": 1,
-            "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/James._G_Birney.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+            "image_url": "https://file.garden/aNtjn2887DiA_8HP/birney.jpg",
             "electoral_victory_message": "",
             "electoral_loss_message": "",
             "no_electoral_majority_message": "",
@@ -139,7 +139,7 @@ campaignTrail_temp.candidate_json = [
             "color_hex": "#19873A",
             "secondary_color_hex": "#e9f5ec",
             "is_active": 1,
-            "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/John_Tyler.png/960px-John_Tyler.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "image_url": "https://file.garden/aNtjn2887DiA_8HP/tyler.jpg",
             "electoral_victory_message": "",
             "electoral_loss_message": "",
             "no_electoral_majority_message": "",
