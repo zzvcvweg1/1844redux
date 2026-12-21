@@ -577,7 +577,7 @@ if (typeof document !== "undefined") {
         }
         #game_window #campaign_sign { background-color: #3A4B70; border-color: #75393D; }
         #game_window #campaign_sign p, #game_window #campaign_sign h3 { color: #FFFFFF; }
-        #game_window #map_container, #game_window #map_container_poll { background-color: #F2F1EA; }
+        #game_window #map_container, #game_window #map_container_poll { background-color: #F4F2E8; }
         #game_window #menu_container, #game_window #menu_container_poll,
         #game_window #overall_result_container, #game_window #state_result_container { background-color: #E3DCCA; }
         #game_window #results_container, #game_window #final_results_description,
