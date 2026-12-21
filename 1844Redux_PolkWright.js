@@ -3556,7 +3556,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 131,
             "state": 403,
-            "state_multiplier": 1
+            "state_multiplier": 0.99
         }
     },
     {
