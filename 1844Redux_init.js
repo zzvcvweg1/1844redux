@@ -107,7 +107,7 @@ campaignTrail_temp.candidate_json = [
         "model": "campaign_trail.candidate",
         "pk": 133,
         "fields": {
-            "first_name": "James",
+            "first_name": "James G.",
             "last_name": "Birney",
             "election": 13,
             "party": "Liberty",
