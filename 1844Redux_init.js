@@ -553,13 +553,10 @@ if (typeof document !== "undefined") {
     style.id = "redux_style";
     style.textContent = `
         .container { background-color: #FAF9F5 !important; border-color: #C9C9C9; color: #000000; }
-        #game_window { background-color: #E3DCCA !important; border-color: #BEB9AC; color: #000000; height: 41em !important; }
-        .game_header { background-color: #75393D !important; border-color: #C9C9C9; height: 4.1em !important; }
+        #game_window { background-color: #E3DCCA !important; border-color: #BEB9AC; color: #000000; }
+        .game_header { background-color: #75393D !important; border-color: #C9C9C9; }
         .game_header h2 { color: #FFFFFF; }
         #wittyquote { background-color: #3A4B70; color: #FFFFFF; }
-        #game_window .inner_window_w_desc { margin: 1em 1em 0 !important; padding-top: 0.5em !important; }
-        #game_window .inner_window_question { margin: 1em 1em .7em !important; padding-top: 0.3em !important; }
-        #game_window #main_content_area { height: 82% !important; }
         #game_window .inner_window_w_desc,
         #game_window .inner_window_front,
         #game_window .inner_window_question,
@@ -583,6 +580,20 @@ if (typeof document !== "undefined") {
         #game_window .inner_window_question h3 {
             background-color: #DFE5E3;
             color: #000000;
+        }
+        #game_window #candidate_pic,
+        #game_window #running_mate_pic {
+            height: 32%;
+            width: auto;
+            aspect-ratio: 3 / 4;
+            object-fit: contain;
+        }
+        #game_window #candidate_image img,
+        #game_window #running_mate_image img {
+            width: 187.5px;
+            height: 250px;
+            object-fit: contain;
+            display: block;
         }
         #game_window #campaign_sign { background-color: #3A4B70; border-color: #75393D; }
         #game_window #campaign_sign p, #game_window #campaign_sign h3 { color: #FFFFFF; }
